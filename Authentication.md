@@ -1,4 +1,4 @@
-The go-sec authentication package offers token-based and basic authentication for services with an HTTP API. The token issuing and validation is done using one of the supported authentication providers.
+The [go-sec](https://github.com/linksmart/go-sec) authentication package offers token-based and basic authentication for services with an HTTP API. The token issuing and validation is done using one of the supported authentication providers.
 
 ### Supported providers
  * `keycloak`: [Keycloak](http://www.keycloak.org)
