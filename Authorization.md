@@ -4,6 +4,7 @@ The [go-sec](https://github.com/linksmart/go-sec) authorization package provides
 The rules are defined in JSON as follows:
 ```json
 {
+    "enabled": true,
     "rules": [
         {
             "resources": ["string"],
@@ -17,17 +18,19 @@ The rules are defined in JSON as follows:
 
 where:
 
+* `enabled` toggles the authorization
 * `rules` is an array of rules, each defined by following parameters:
-* `resources` is an array of resources (api endpoints) to which the rule apply
-* `methods` is an array of HTTP methods to which the rule apply
-* `users` is an array of users to which the rule apply
-* `groups` is an array of users to which the rule apply
+  * `resources` is an array of resources (api endpoints) to which the rule apply
+  * `methods` is an array of HTTP methods to which the rule apply
+  * `users` is an array of users to which the rule apply
+  * `groups` is an array of users to which the rule apply
 
 A request will be authorized if it matches the resource, method, and either of user or group given in a single rule. The authorization is given if any of the rules match (rules do notoverride each other).
 
 **Example**
 ```json
 {
+    "enabled": true,
     "rules": [
         {
             "resources": ["/rc"],
@@ -58,6 +61,7 @@ An API can open public access to certain endpoints or methods by creating a rule
 **Example**
 ```json
 {
+    "enabled": true,
     "rules": [
         {
             "resources": ["/rc"],
