@@ -1,4 +1,4 @@
-The [go-sec](https://github.com/linksmart/go-sec) authorization package provides simple rule-based authorization that can be used to implement access control in the services.
+The [go-sec](https://github.com/linksmart/go-sec) authorization package provides simple rule-based authorization to HTTP-based web services. This extends the [authentication](https://github.com/linksmart/go-sec/wiki/Authentication) flows. 
 
 ## Configuration
 The rules are defined in JSON as follows:
