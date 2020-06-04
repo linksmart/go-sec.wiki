@@ -1,5 +1,7 @@
 The [go-sec](https://github.com/linksmart/go-sec) package offers token-based and basic authentication for HTTP APIs of web services.
 
+This can be chained with rule-based authorization for additional access control; see [Authorization](https://github.com/linksmart/go-sec/wiki/Authorization).
+
 ### Supported identity providers
 Identity providers are OAuth 2.0 or OpenID Connect servers.
  * `keycloak`: [Keycloak](http://www.keycloak.org)
