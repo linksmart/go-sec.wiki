@@ -1,4 +1,4 @@
-The [go-sec](https://github.com/linksmart/go-sec) package offers token-based and basic authentication for HTTP APIs of web services. Tokens are issued using an identity provider.
+The [go-sec](https://github.com/linksmart/go-sec) package offers token-based and basic authentication for HTTP APIs of web services.
 
 ### Supported identity providers
 Identity providers are OAuth 2.0 or OpenID Connect servers.
@@ -7,6 +7,8 @@ Identity providers are OAuth 2.0 or OpenID Connect servers.
 
 ## Token-Based Authentication
 In token-based authentication, the user follows an **OAuth 2.0 Grant Type** (Authorization Code, Implicit) to obtains a token from the identity provider. The token is passed to the web service on each request. The web service then validates the given token to grant access.
+
+Tokens are typically JWT tokens issued and signed by the identity provider.
 
 ### Authenticated Request
 The token is sent in the Authorization request header field using the [Bearer](https://tools.ietf.org/html/draft-ietf-oauth-v2-bearer-23#section-2.1) method. For example:
