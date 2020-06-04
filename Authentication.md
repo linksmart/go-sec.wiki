@@ -1,4 +1,4 @@
-The [go-sec](https://github.com/linksmart/go-sec) package offers token-based and basic authentication for HTTP APIs of web services.
+The [go-sec](https://github.com/linksmart/go-sec) authentication package offers token-based and basic authentication for HTTP APIs of web services.
 
 This can be chained with rule-based authorization for additional access control; see [Authorization](https://github.com/linksmart/go-sec/wiki/Authorization).
 
