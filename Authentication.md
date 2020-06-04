@@ -6,7 +6,7 @@ Identity providers are OAuth 2.0 or OpenID Connect servers.
 
 
 ## Token-Based Authentication
-In token-based authentication, the user follows an **OAuth 2.0 Grant Type** (Authorization Code, Implicit) to obtains a token from the identity provider. The token is passed to the web service on each request. The web service then validates the given token to grant access.
+In token-based authentication, the user follows an **OAuth 2.0 Grant Type** (e.g. Authorization Code, Implicit) to obtains a token from the identity provider. The token is passed to the web service on each request. The web service then validates the given token to grant access.
 
 Tokens are typically JWT tokens issued and signed by the identity provider.
 
