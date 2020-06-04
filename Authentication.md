@@ -8,9 +8,9 @@ Identity providers are OAuth 2.0 / OpenID Connect servers.
 
 
 ## Token-Based Authentication
-In token-based authentication, the user follows an **OAuth 2.0 Grant Type** (e.g. Authorization Code, Implicit) to obtains a token from the identity provider. The token is passed to the web service on each request. The web service then validates the given token to grant access.
+In token-based authentication, the user follows an **OAuth 2.0 Grant Type** (e.g. Client Credentials, Authorization Code, Implicit) depending on the application to obtains a token from the identity provider. The token is passed to the web service on each request. The web service then validates the given token to grant access.
 
-Tokens are typically JWT tokens issued and signed by the identity provider.
+The token is typically a JSON Web Token (JWT), issued and signed by the identity provider. The token is verified locally by the web service using the public key of the issuer, or by invoking issuer's introspection endpoint.
 
 ### Authenticated Request
 The token is sent in the Authorization request header field using the [Bearer](https://tools.ietf.org/html/draft-ietf-oauth-v2-bearer-23#section-2.1) method. For example:
