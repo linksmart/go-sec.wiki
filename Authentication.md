@@ -3,7 +3,7 @@ The [go-sec](https://github.com/linksmart/go-sec) authentication package offers 
 This can be chained with rule-based authorization for additional access control; see [Authorization](https://github.com/linksmart/go-sec/wiki/Authorization).
 
 ### Supported identity providers
-Identity providers are OAuth 2.0 or OpenID Connect servers.
+Identity providers are OAuth 2.0 / OpenID Connect servers.
  * `keycloak`: [Keycloak](http://www.keycloak.org)
 
 
