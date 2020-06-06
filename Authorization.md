@@ -19,13 +19,13 @@ The rules are defined in JSON as follows:
 where:
 
 * `enabled` toggles the authorization
-* `rules` is an array of rules, each defined by following parameters:
+* `rules` is a **whilelist** array of rules, each defined by following parameters:
   * `resources` is an array of resources (api endpoints) to which the rule apply
   * `methods` is an array of HTTP methods to which the rule apply
   * `users` is an array of users to which the rule apply
   * `groups` is an array of users to which the rule apply
 
-A request will be authorized if it matches the resource, method, and either of user or group given in a single rule. The authorization is given if any of the rules match (rules do notoverride each other).
+A request will be authorized if it matches the resource, method, and **either of** user or group given in a single rule. The authorization is given if any of the rules match (rules do not override each other).
 
 **Example**
 ```json
@@ -33,14 +33,14 @@ A request will be authorized if it matches the resource, method, and either of
     "enabled": true,
     "rules": [
         {
-            "resources": ["/rc"],
+            "resources": ["/res"],
             "methods": ["GET"],
-            "users": ["fit"],
+            "users": ["linksmart"],
             "groups": ["admin"]
         },
         {
-            "resources": ["/rc"],
-            "methods": ["POST", "PUT", "DELETE"],
+            "resources": ["/res"],
+            "methods": ["PUT", "DELETE"],
             "users": [],
             "groups": ["admin"]
         }
@@ -50,13 +50,13 @@ A request will be authorized if it matches the resource, method, and either of
 
 Given the set of rules in the example above:
 
- * user fit can perform GET requests on resources with path starting with /rc
- * a user from group admin can perform GET, POST, PUT and DELETE requests on resources with path starting with /rc
+ * user `linksmart` can perform `GET` requests on resources with path starting with `/res`
+ * a user from group `admin` can perform `GET` as well as `PUT` and `DELETE` requests on resources with path starting with `/res`
 
 
 
 ### Public Access
-An API can open public access to certain endpoints or methods by creating a rule for group "anonymous".
+An API can open public access to certain endpoints or methods by creating a rule for group `anonymous`.
 
 **Example**
 ```json
@@ -64,13 +64,13 @@ An API can open public access to certain endpoints or methods by creating a rule
     "enabled": true,
     "rules": [
         {
-            "resources": ["/rc"],
+            "resources": ["/res"],
             "methods": ["GET"],
             "groups": ["anonymous"]
         },
         {
-            "resources": ["/rc"],
-            "methods": ["GET", "POST", "PUT", "DELETE"],
+            "resources": ["/res"],
+            "methods": ["GET", "PUT", "DELETE"],
             "groups": ["admin"]
         }
     ]
@@ -79,5 +79,5 @@ An API can open public access to certain endpoints or methods by creating a rule
 
 Given the set of rules in the example above:
 
- * an unauthenticated user can perform GET requests on resources with path starting with /rc
- * a user from group admin can perform GET, POST, PUT and DELETE requests on resources with path starting with /rc
+ * an unauthenticated user can perform `GET` requests on resources with path starting with `/res`
+ * a user from group `admin` can perform `GET`, `PUT` and `DELETE` requests on resources with path starting with `/res`
