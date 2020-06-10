@@ -5,7 +5,7 @@ The Keycloak well-known configuration endpoint lists OpenID Connect endpoints:
 Depending on the configuration of the web service, access can be granted using Bearer tokens and optionally also as Basic Auth.
 
 ### Authenticate with Bearer Token
-The token should be obtained from the designated issuer.
+The token should be obtained from a designated issuer.
 
 There are few available OAuth 2.0 flows. Use the one which is most appropriate for your application.
 
