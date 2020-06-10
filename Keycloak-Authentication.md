@@ -1,5 +1,3 @@
-# Keycloak Authentication
-
 The Keycloak well-known configuration endpoint lists OpenID Connect endpoints:
 
 `/realms/{realm-name}/.well-known/openid-configuration`
@@ -14,7 +12,7 @@ There are few available OAuth 2.0 flows. Use the one which is most appropriate f
 ##### Get `id_token` via OAuth 2.0 Authorization Code Grant
 Open the following URL in a web browser, login and get the `code`:
 
-`<authorization-endpoint>?client_id=thing-directory&redirect_uri=urn:ietf:wg:oauth:2.0:oob&response_type=code&scope=openid`
+`<authorization-endpoint>?client_id=<client-id>&redirect_uri=urn:ietf:wg:oauth:2.0:oob&response_type=code&scope=openid`
 
 Change the value of `redirect_uri` to have an actual redirect instead of getting the code in body.
 ```bash
@@ -58,3 +56,6 @@ Pass the base64-encoded credentials as part of the requests in the Authorization
 Authorization: Basic <base64(<user>:<pass>)>
 ```
 The service uses OAuth 2.0 Resource Owner Password Credentials Grant to contact the Identity Provider and exchange credentials for `id_token` and `refresh_token`.
+
+## Keycloak Client Configuration
+TBA
