@@ -5,6 +5,7 @@ This can be chained with rule-based authorization for additional access control;
 ### Supported identity providers
 Identity providers are OAuth 2.0 / OpenID Connect servers.
  * `keycloak`: [Keycloak](http://www.keycloak.org)
+   - [Keycloak Authentication Instructions](https://github.com/linksmart/go-sec/wiki/Keycloak-Authentication)
 
 
 ## Token-Based Authentication
