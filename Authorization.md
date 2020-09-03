@@ -19,7 +19,7 @@ The rules are defined in JSON as follows:
 where:
 
 * `enabled` toggles the authorization
-* `rules` is a **whilelist** array of rules, each defined by following parameters:
+* `rules` is a **allow-list** array of rules, each defined by following parameters:
   * `resources` is an array of resources (api endpoints) to which the rule apply
   * `methods` is an array of HTTP methods to which the rule apply
   * `users` is an array of users to which the rule apply
