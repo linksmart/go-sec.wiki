@@ -47,7 +47,6 @@ A request will be authorized if it matches the resource, method, and **either 
         {
             "paths": ["/res"],
             "methods": ["PUT", "DELETE"],
-            "users": [],
             "groups": ["admin"]
         },
         {
