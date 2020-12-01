@@ -29,7 +29,7 @@ where:
   * `groups` is an array of user groups to which the rule applies
   * `roles` is an array of user roles to which the rule applies
   * `clients` is an array of clients to which the rule applies
-  * `denyPathSubstrings` is an array of path substrings exceptions for which access is excluded within this rule's scope 
+  * `denyPathSubstrings` is an array of path substring exceptions for which access is excluded within this rule's scope 
 
 A request will be authorized if it matches the resource, method, and **either of** user or group given in a single rule. The authorization is given if any of the rules match (rules do not override each other).
 
