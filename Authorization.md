@@ -7,7 +7,7 @@ The rules are defined in JSON as follows:
     "enabled": true,
     "rules": [
         {
-            "resources": ["string"],
+            "paths": ["string"],
             "methods": ["string"],
             "users": ["string"],
             "groups": ["string"]
@@ -20,7 +20,7 @@ where:
 
 * `enabled` toggles the authorization
 * `rules` is an **allow-list** array of rules, each defined by the following parameters:
-  * `resources` is an array of resources (API endpoints) to which the rule apply
+  * `paths` is an array of HTTP path prefixes (API endpoints) to which the rule apply
   * `methods` is an array of HTTP methods to which the rule applies
   * `users` is an array of users to which the rule apply
   * `groups` is an array of users to which the rule applies
@@ -33,13 +33,13 @@ A request will be authorized if it matches the resource, method, and **either 
     "enabled": true,
     "rules": [
         {
-            "resources": ["/res"],
+            "paths": ["/res"],
             "methods": ["GET"],
             "users": ["linksmart"],
             "groups": ["admin"]
         },
         {
-            "resources": ["/res"],
+            "paths": ["/res"],
             "methods": ["PUT", "DELETE"],
             "users": [],
             "groups": ["admin"]
@@ -64,12 +64,12 @@ An API can open public access to certain endpoints or methods by creating a rule
     "enabled": true,
     "rules": [
         {
-            "resources": ["/res"],
+            "paths": ["/res"],
             "methods": ["GET"],
             "groups": ["anonymous"]
         },
         {
-            "resources": ["/res"],
+            "paths": ["/res"],
             "methods": ["GET", "PUT", "DELETE"],
             "groups": ["admin"]
         }
